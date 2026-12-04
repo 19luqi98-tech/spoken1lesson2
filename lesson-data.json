@@ -1,0 +1,1542 @@
+{
+  "words": [
+    {
+      "id": 0,
+      "han": "年龄",
+      "py": "nián líng",
+      "th": "อายุ",
+      "en": "age",
+      "img": "01_年龄_岁.webp",
+      "tip": {
+        "h": "问年龄：你今年几岁？",
+        "p": "wèn nián líng nǐ jīn nián jǐ suì",
+        "th": "ถามอายุ: ปีนี้คุณอายุกี่ปี",
+        "en": "Ask age: How old are you this year?"
+      },
+      "coll": [
+        {
+          "h": "问年龄",
+          "p": "wèn nián líng",
+          "th": "ถามอายุ",
+          "en": "ask about age"
+        },
+        {
+          "h": "我的年龄",
+          "p": "wǒ de nián líng",
+          "th": "อายุของฉัน",
+          "en": "my age"
+        }
+      ],
+      "examples": [
+        {
+          "h": "你今年几岁？",
+          "p": "nǐ jīn nián jǐ suì",
+          "th": "ปีนี้คุณอายุกี่ปี",
+          "en": "How old are you this year?"
+        },
+        {
+          "h": "他的年龄是十三岁。",
+          "p": "tā de nián líng shì shí sān suì",
+          "th": "เขาอายุ 13 ปี",
+          "en": "He is thirteen years old."
+        },
+        {
+          "h": "我们的年龄一样。",
+          "p": "wǒ men de nián líng yí yàng",
+          "th": "พวกเราอายุเท่ากัน",
+          "en": "We are the same age."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": 1,
+      "han": "属相",
+      "py": "shǔ xiàng",
+      "th": "ปีนักษัตร",
+      "en": "Chinese zodiac sign",
+      "img": "02_属相.webp",
+      "tip": {
+        "h": "属相有十二个。",
+        "p": "shǔ xiàng yǒu shí èr gè",
+        "th": "นักษัตรมี 12 แบบ",
+        "en": "There are twelve zodiac signs."
+      },
+      "coll": [
+        {
+          "h": "十二属相",
+          "p": "shí èr shǔ xiàng",
+          "th": "สิบสองนักษัตร",
+          "en": "twelve zodiac signs"
+        },
+        {
+          "h": "我的属相",
+          "p": "wǒ de shǔ xiàng",
+          "th": "ปีนักษัตรของฉัน",
+          "en": "my zodiac sign"
+        }
+      ],
+      "examples": [
+        {
+          "h": "你的属相是什么？",
+          "p": "nǐ de shǔ xiàng shì shén me",
+          "th": "คุณเกิดปีนักษัตรอะไร",
+          "en": "What is your zodiac sign?"
+        },
+        {
+          "h": "我的属相是龙。",
+          "p": "wǒ de shǔ xiàng shì lóng",
+          "th": "ฉันเกิดปีมะโรง",
+          "en": "My zodiac sign is Dragon."
+        },
+        {
+          "h": "你的属相是马吗？",
+          "p": "nǐ de shǔ xiàng shì mǎ ma",
+          "th": "คุณเกิดปีมะเมียใช่ไหม",
+          "en": "Are you a Horse?"
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": 2,
+      "han": "属",
+      "py": "shǔ",
+      "th": "เกิดปีนักษัตร",
+      "en": "to be born under (a sign)",
+      "img": "03_属.webp",
+      "tip": {
+        "h": "我属龙。",
+        "p": "wǒ shǔ lóng",
+        "th": "ฉันเกิดปีมะโรง",
+        "en": "I am a Dragon."
+      },
+      "coll": [
+        {
+          "h": "属龙",
+          "p": "shǔ lóng",
+          "th": "เกิดปีมะโรง",
+          "en": "be a Dragon"
+        },
+        {
+          "h": "属蛇",
+          "p": "shǔ shé",
+          "th": "เกิดปีมะเส็ง",
+          "en": "be a Snake"
+        }
+      ],
+      "examples": [
+        {
+          "h": "你属什么？",
+          "p": "nǐ shǔ shén me",
+          "th": "คุณเกิดปีนักษัตรอะไร",
+          "en": "What sign are you?"
+        },
+        {
+          "h": "我属马。",
+          "p": "wǒ shǔ mǎ",
+          "th": "ฉันเกิดปีมะเมีย",
+          "en": "I am a Horse."
+        },
+        {
+          "h": "妈妈属兔。",
+          "p": "mā ma shǔ tù",
+          "th": "แม่เกิดปีเถาะ",
+          "en": "Mom is a Rabbit."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": 3,
+      "han": "岁",
+      "py": "suì",
+      "th": "ขวบ / ปี (บอกอายุ)",
+      "en": "years old",
+      "img": "01_年龄_岁.webp",
+      "tip": {
+        "h": "数字放在“岁”前面。",
+        "p": "shù zì fàng zài suì qián miàn",
+        "th": "ใส่ตัวเลขก่อนคำว่า 岁",
+        "en": "Put the number before 岁."
+      },
+      "coll": [
+        {
+          "h": "十三岁",
+          "p": "shí sān suì",
+          "th": "อายุ 13 ปี",
+          "en": "thirteen years old"
+        },
+        {
+          "h": "几岁",
+          "p": "jǐ suì",
+          "th": "กี่ขวบ",
+          "en": "how old"
+        }
+      ],
+      "examples": [
+        {
+          "h": "我今年十三岁。",
+          "p": "wǒ jīn nián shí sān suì",
+          "th": "ปีนี้ฉันอายุ 13 ปี",
+          "en": "I am thirteen this year."
+        },
+        {
+          "h": "妹妹九岁。",
+          "p": "mèi mei jiǔ suì",
+          "th": "น้องสาวอายุ 9 ปี",
+          "en": "My younger sister is nine."
+        },
+        {
+          "h": "你几岁？",
+          "p": "nǐ jǐ suì",
+          "th": "คุณอายุกี่ขวบ",
+          "en": "How old are you?"
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": 4,
+      "han": "年纪",
+      "py": "nián jì",
+      "th": "อายุ",
+      "en": "age",
+      "img": "04_年纪_奶奶.webp",
+      "tip": {
+        "h": "年纪也是年龄。",
+        "p": "nián jì yě shì nián líng",
+        "th": "年纪 ก็หมายถึงอายุ",
+        "en": "年纪 also means age."
+      },
+      "coll": [
+        {
+          "h": "年纪大",
+          "p": "nián jì dà",
+          "th": "อายุมาก",
+          "en": "old"
+        },
+        {
+          "h": "年纪小",
+          "p": "nián jì xiǎo",
+          "th": "อายุน้อย",
+          "en": "young"
+        }
+      ],
+      "examples": [
+        {
+          "h": "爷爷年纪大。",
+          "p": "yé ye nián jì dà",
+          "th": "คุณปู่อายุมาก",
+          "en": "Grandpa is old."
+        },
+        {
+          "h": "妹妹年纪小。",
+          "p": "mèi mei nián jì xiǎo",
+          "th": "น้องสาวอายุน้อย",
+          "en": "My little sister is young."
+        },
+        {
+          "h": "您多大年纪？",
+          "p": "nín duō dà nián jì",
+          "th": "ท่านอายุเท่าไร",
+          "en": "May I ask your age?"
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": 5,
+      "han": "高寿",
+      "py": "gāo shòu",
+      "th": "อายุ (คำสุภาพสำหรับผู้สูงอายุ)",
+      "en": "venerable age",
+      "img": "05_高寿_爷爷.webp",
+      "tip": {
+        "h": "问爷爷奶奶，可以用“高寿”。",
+        "p": "wèn yé ye nǎi nai kě yǐ yòng gāo shòu",
+        "th": "ใช้คำว่า 高寿 ถามอายุผู้สูงอายุอย่างสุภาพ",
+        "en": "Use 高寿 politely for older people."
+      },
+      "coll": [
+        {
+          "h": "您高寿？",
+          "p": "nín gāo shòu",
+          "th": "ท่านอายุเท่าไร (สุภาพ)",
+          "en": "How old are you? (respectful)"
+        },
+        {
+          "h": "问高寿",
+          "p": "wèn gāo shòu",
+          "th": "ถามอายุผู้สูงอายุ",
+          "en": "ask an elder’s age"
+        }
+      ],
+      "examples": [
+        {
+          "h": "爷爷，您高寿？",
+          "p": "yé ye nín gāo shòu",
+          "th": "คุณปู่ครับ/คะ ท่านอายุเท่าไร",
+          "en": "Grandpa, may I ask your age?"
+        },
+        {
+          "h": "奶奶今年八十岁。",
+          "p": "nǎi nai jīn nián bā shí suì",
+          "th": "คุณย่าปีนี้อายุ 80 ปี",
+          "en": "Grandma is eighty this year."
+        },
+        {
+          "h": "爷爷年纪很大。",
+          "p": "yé ye nián jì hěn dà",
+          "th": "คุณปู่อายุมากแล้ว",
+          "en": "Grandpa is very old."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": 6,
+      "han": "猜",
+      "py": "cāi",
+      "th": "เดา",
+      "en": "guess",
+      "img": "06_猜.webp",
+      "tip": {
+        "h": "不知道，可以猜一猜。",
+        "p": "bù zhī dào kě yǐ cāi yi cāi",
+        "th": "ถ้าไม่รู้ ลองเดาดู",
+        "en": "If you don’t know, take a guess."
+      },
+      "coll": [
+        {
+          "h": "猜年龄",
+          "p": "cāi nián líng",
+          "th": "เดาอายุ",
+          "en": "guess the age"
+        },
+        {
+          "h": "猜一猜",
+          "p": "cāi yi cāi",
+          "th": "ลองเดาดู",
+          "en": "take a guess"
+        }
+      ],
+      "examples": [
+        {
+          "h": "你猜我几岁？",
+          "p": "nǐ cāi wǒ jǐ suì",
+          "th": "ลองเดาว่าฉันอายุเท่าไร",
+          "en": "Guess how old I am."
+        },
+        {
+          "h": "我猜十三岁。",
+          "p": "wǒ cāi shí sān suì",
+          "th": "ฉันเดาว่า 13 ปี",
+          "en": "I guess thirteen."
+        },
+        {
+          "h": "你猜对了！",
+          "p": "nǐ cāi duì le",
+          "th": "คุณเดาถูกแล้ว",
+          "en": "You guessed right!"
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": 7,
+      "han": "左右",
+      "py": "zuǒ yòu",
+      "th": "ประมาณ / ราว ๆ",
+      "en": "about; approximately",
+      "img": "07_左右.webp",
+      "tip": {
+        "h": "二十岁左右，就是大约二十岁。",
+        "p": "èr shí suì zuǒ yòu jiù shì dà yuē èr shí suì",
+        "th": "二十岁左右 หมายถึงอายุประมาณ 20 ปี",
+        "en": "二十岁左右 means about twenty."
+      },
+      "coll": [
+        {
+          "h": "十岁左右",
+          "p": "shí suì zuǒ yòu",
+          "th": "ประมาณ 10 ปี",
+          "en": "around ten"
+        },
+        {
+          "h": "二十岁左右",
+          "p": "èr shí suì zuǒ yòu",
+          "th": "ประมาณ 20 ปี",
+          "en": "around twenty"
+        }
+      ],
+      "examples": [
+        {
+          "h": "他二十岁左右。",
+          "p": "tā èr shí suì zuǒ yòu",
+          "th": "เขาอายุประมาณ 20 ปี",
+          "en": "He is about twenty."
+        },
+        {
+          "h": "她十岁左右。",
+          "p": "tā shí suì zuǒ yòu",
+          "th": "เธออายุประมาณ 10 ปี",
+          "en": "She is around ten."
+        },
+        {
+          "h": "爸爸四十岁左右。",
+          "p": "bà ba sì shí suì zuǒ yòu",
+          "th": "พ่ออายุประมาณ 40 ปี",
+          "en": "Dad is about forty."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": 8,
+      "han": "觉得",
+      "py": "jué de",
+      "th": "คิดว่า / รู้สึกว่า",
+      "en": "think; feel",
+      "img": "08_觉得.webp",
+      "tip": {
+        "h": "我觉得，就是我想。",
+        "p": "wǒ jué de jiù shì wǒ xiǎng",
+        "th": "我觉得 ใช้พูดความคิดของตนเอง",
+        "en": "我觉得 expresses what you think."
+      },
+      "coll": [
+        {
+          "h": "我觉得",
+          "p": "wǒ jué de",
+          "th": "ฉันคิดว่า",
+          "en": "I think"
+        },
+        {
+          "h": "你觉得",
+          "p": "nǐ jué de",
+          "th": "คุณคิดว่า",
+          "en": "you think"
+        }
+      ],
+      "examples": [
+        {
+          "h": "我觉得很好。",
+          "p": "wǒ jué de hěn hǎo",
+          "th": "ฉันคิดว่าดีมาก",
+          "en": "I think it is good."
+        },
+        {
+          "h": "你觉得他几岁？",
+          "p": "nǐ jué de tā jǐ suì",
+          "th": "คุณคิดว่าเขาอายุเท่าไร",
+          "en": "How old do you think he is?"
+        },
+        {
+          "h": "我觉得他十三岁。",
+          "p": "wǒ jué de tā shí sān suì",
+          "th": "ฉันคิดว่าเขาอายุ 13 ปี",
+          "en": "I think he is thirteen."
+        }
+      ],
+      "part": 1
+    },
+    {
+      "id": 9,
+      "han": "爷爷",
+      "py": "yé ye",
+      "th": "คุณปู่ (พ่อของพ่อ)",
+      "en": "paternal grandfather",
+      "img": "05_高寿_爷爷.webp",
+      "tip": {
+        "h": "爷爷是爸爸的爸爸。",
+        "p": "yé ye shì bà ba de bà ba",
+        "th": "爷爷 คือพ่อของพ่อ",
+        "en": "爷爷 is Dad’s father."
+      },
+      "coll": [
+        {
+          "h": "我的爷爷",
+          "p": "wǒ de yé ye",
+          "th": "คุณปู่ของฉัน",
+          "en": "my grandpa"
+        },
+        {
+          "h": "爷爷奶奶",
+          "p": "yé ye nǎi nai",
+          "th": "คุณปู่คุณย่า",
+          "en": "grandpa and grandma"
+        }
+      ],
+      "examples": [
+        {
+          "h": "这是我的爷爷。",
+          "p": "zhè shì wǒ de yé ye",
+          "th": "นี่คือคุณปู่ของฉัน",
+          "en": "This is my grandpa."
+        },
+        {
+          "h": "爷爷今年七十岁。",
+          "p": "yé ye jīn nián qī shí suì",
+          "th": "ปีนี้คุณปู่อายุ 70 ปี",
+          "en": "Grandpa is seventy this year."
+        },
+        {
+          "h": "爷爷属龙。",
+          "p": "yé ye shǔ lóng",
+          "th": "คุณปู่เกิดปีมะโรง",
+          "en": "Grandpa is a Dragon."
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": 10,
+      "han": "奶奶",
+      "py": "nǎi nai",
+      "th": "คุณย่า (แม่ของพ่อ)",
+      "en": "paternal grandmother",
+      "img": "04_年纪_奶奶.webp",
+      "tip": {
+        "h": "奶奶是爸爸的妈妈。",
+        "p": "nǎi nai shì bà ba de mā ma",
+        "th": "奶奶 คือแม่ของพ่อ",
+        "en": "奶奶 is Dad’s mother."
+      },
+      "coll": [
+        {
+          "h": "我的奶奶",
+          "p": "wǒ de nǎi nai",
+          "th": "คุณย่าของฉัน",
+          "en": "my grandma"
+        },
+        {
+          "h": "爷爷奶奶",
+          "p": "yé ye nǎi nai",
+          "th": "คุณปู่คุณย่า",
+          "en": "grandparents"
+        }
+      ],
+      "examples": [
+        {
+          "h": "这是我的奶奶。",
+          "p": "zhè shì wǒ de nǎi nai",
+          "th": "นี่คือคุณย่าของฉัน",
+          "en": "This is my grandma."
+        },
+        {
+          "h": "奶奶今年六十岁。",
+          "p": "nǎi nai jīn nián liù shí suì",
+          "th": "ปีนี้คุณย่าอายุ 60 ปี",
+          "en": "Grandma is sixty this year."
+        },
+        {
+          "h": "我爱奶奶。",
+          "p": "wǒ ài nǎi nai",
+          "th": "ฉันรักคุณย่า",
+          "en": "I love grandma."
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": 11,
+      "han": "叔叔",
+      "py": "shū shu",
+      "th": "คุณอา / คุณลุง (น้องชายของพ่อ)",
+      "en": "uncle",
+      "img": "09_叔叔.webp",
+      "tip": {
+        "h": "叔叔是爸爸的弟弟。",
+        "p": "shū shu shì bà ba de dì di",
+        "th": "叔叔 คือน้องชายของพ่อ",
+        "en": "叔叔 is Dad’s younger brother."
+      },
+      "coll": [
+        {
+          "h": "我的叔叔",
+          "p": "wǒ de shū shu",
+          "th": "คุณอาของฉัน",
+          "en": "my uncle"
+        },
+        {
+          "h": "张叔叔",
+          "p": "zhāng shū shu",
+          "th": "คุณอาจาง",
+          "en": "Uncle Zhang"
+        }
+      ],
+      "examples": [
+        {
+          "h": "这是我的叔叔。",
+          "p": "zhè shì wǒ de shū shu",
+          "th": "นี่คือคุณอาของฉัน",
+          "en": "This is my uncle."
+        },
+        {
+          "h": "叔叔今年三十岁。",
+          "p": "shū shu jīn nián sān shí suì",
+          "th": "ปีนี้คุณอาอายุ 30 ปี",
+          "en": "Uncle is thirty this year."
+        },
+        {
+          "h": "叔叔，您好！",
+          "p": "shū shu nín hǎo",
+          "th": "สวัสดีครับ/ค่ะ คุณอา",
+          "en": "Hello, uncle!"
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": 12,
+      "han": "阿姨",
+      "py": "ā yí",
+      "th": "คุณน้า / คุณป้า",
+      "en": "aunt; auntie",
+      "img": "10_阿姨.webp",
+      "tip": {
+        "h": "阿姨可以是妈妈的姐姐。",
+        "p": "ā yí kě yǐ shì mā ma de jiě jie",
+        "th": "阿姨 อาจหมายถึงพี่สาวของแม่",
+        "en": "阿姨 can mean Mom’s older sister."
+      },
+      "coll": [
+        {
+          "h": "我的阿姨",
+          "p": "wǒ de ā yí",
+          "th": "คุณน้าของฉัน",
+          "en": "my aunt"
+        },
+        {
+          "h": "李阿姨",
+          "p": "lǐ ā yí",
+          "th": "คุณน้าหลี",
+          "en": "Auntie Li"
+        }
+      ],
+      "examples": [
+        {
+          "h": "这是我的阿姨。",
+          "p": "zhè shì wǒ de ā yí",
+          "th": "นี่คือคุณน้าของฉัน",
+          "en": "This is my aunt."
+        },
+        {
+          "h": "阿姨今年四十岁。",
+          "p": "ā yí jīn nián sì shí suì",
+          "th": "ปีนี้คุณน้าอายุ 40 ปี",
+          "en": "Auntie is forty this year."
+        },
+        {
+          "h": "阿姨，您好！",
+          "p": "ā yí nín hǎo",
+          "th": "สวัสดีครับ/ค่ะ คุณน้า",
+          "en": "Hello, auntie!"
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": 13,
+      "han": "朋友",
+      "py": "péng you",
+      "th": "เพื่อน",
+      "en": "friend",
+      "img": "11_朋友.webp",
+      "tip": {
+        "h": "朋友是一起玩的同学。",
+        "p": "péng you shì yì qǐ wán de tóng xué",
+        "th": "朋友 คือเพื่อนที่เราเล่นด้วย",
+        "en": "A friend is someone we play with."
+      },
+      "coll": [
+        {
+          "h": "好朋友",
+          "p": "hǎo péng you",
+          "th": "เพื่อนสนิท",
+          "en": "good friend"
+        },
+        {
+          "h": "我的朋友",
+          "p": "wǒ de péng you",
+          "th": "เพื่อนของฉัน",
+          "en": "my friend"
+        }
+      ],
+      "examples": [
+        {
+          "h": "这是我的朋友。",
+          "p": "zhè shì wǒ de péng you",
+          "th": "นี่คือเพื่อนของฉัน",
+          "en": "This is my friend."
+        },
+        {
+          "h": "我们是朋友。",
+          "p": "wǒ men shì péng you",
+          "th": "พวกเราเป็นเพื่อนกัน",
+          "en": "We are friends."
+        },
+        {
+          "h": "我有三个朋友。",
+          "p": "wǒ yǒu sān gè péng you",
+          "th": "ฉันมีเพื่อนสามคน",
+          "en": "I have three friends."
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": 14,
+      "han": "同学",
+      "py": "tóng xué",
+      "th": "เพื่อนร่วมชั้น / นักเรียน",
+      "en": "classmate",
+      "img": "12_同学.webp",
+      "tip": {
+        "h": "同学和我在一个班。",
+        "p": "tóng xué hé wǒ zài yí gè bān",
+        "th": "同学 คือเพื่อนในห้องเรียนเดียวกัน",
+        "en": "A classmate is in my class."
+      },
+      "coll": [
+        {
+          "h": "我的同学",
+          "p": "wǒ de tóng xué",
+          "th": "เพื่อนร่วมชั้นของฉัน",
+          "en": "my classmate"
+        },
+        {
+          "h": "同学们",
+          "p": "tóng xué men",
+          "th": "นักเรียนทุกคน",
+          "en": "classmates"
+        }
+      ],
+      "examples": [
+        {
+          "h": "他是我的同学。",
+          "p": "tā shì wǒ de tóng xué",
+          "th": "เขาเป็นเพื่อนร่วมชั้นของฉัน",
+          "en": "He is my classmate."
+        },
+        {
+          "h": "我们是同学。",
+          "p": "wǒ men shì tóng xué",
+          "th": "พวกเราเป็นเพื่อนร่วมชั้น",
+          "en": "We are classmates."
+        },
+        {
+          "h": "同学们好！",
+          "p": "tóng xué men hǎo",
+          "th": "สวัสดีนักเรียนทุกคน",
+          "en": "Hello, everyone!"
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": 15,
+      "han": "小朋友",
+      "py": "xiǎo péng you",
+      "th": "เด็กน้อย",
+      "en": "young child",
+      "img": "13_小朋友.webp",
+      "tip": {
+        "h": "小朋友是小孩子。",
+        "p": "xiǎo péng you shì xiǎo hái zi",
+        "th": "小朋友 คือเด็กเล็ก",
+        "en": "小朋友 means a young child."
+      },
+      "coll": [
+        {
+          "h": "小朋友们",
+          "p": "xiǎo péng you men",
+          "th": "เด็ก ๆ",
+          "en": "children"
+        },
+        {
+          "h": "一个小朋友",
+          "p": "yí gè xiǎo péng you",
+          "th": "เด็กคนหนึ่ง",
+          "en": "one child"
+        }
+      ],
+      "examples": [
+        {
+          "h": "小朋友，你几岁？",
+          "p": "xiǎo péng you nǐ jǐ suì",
+          "th": "หนูอายุกี่ขวบ",
+          "en": "How old are you, little one?"
+        },
+        {
+          "h": "这个小朋友五岁。",
+          "p": "zhè gè xiǎo péng you wǔ suì",
+          "th": "เด็กคนนี้อายุ 5 ปี",
+          "en": "This child is five."
+        },
+        {
+          "h": "小朋友们好！",
+          "p": "xiǎo péng you men hǎo",
+          "th": "สวัสดีเด็ก ๆ",
+          "en": "Hello, children!"
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": 16,
+      "han": "先生",
+      "py": "xiān sheng",
+      "th": "คุณผู้ชาย / นาย",
+      "en": "Mr.; sir",
+      "img": "14_先生.webp",
+      "tip": {
+        "h": "姓在前，先生在后。",
+        "p": "xìng zài qián xiān sheng zài hòu",
+        "th": "ใส่นามสกุลก่อนคำว่า 先生",
+        "en": "Put the surname before 先生."
+      },
+      "coll": [
+        {
+          "h": "王先生",
+          "p": "wáng xiān sheng",
+          "th": "คุณหวัง",
+          "en": "Mr. Wang"
+        },
+        {
+          "h": "李先生",
+          "p": "lǐ xiān sheng",
+          "th": "คุณหลี่",
+          "en": "Mr. Li"
+        }
+      ],
+      "examples": [
+        {
+          "h": "王先生，您好！",
+          "p": "wáng xiān sheng nín hǎo",
+          "th": "สวัสดีครับ/ค่ะ คุณหวัง",
+          "en": "Hello, Mr. Wang."
+        },
+        {
+          "h": "这是李先生。",
+          "p": "zhè shì lǐ xiān sheng",
+          "th": "นี่คือคุณหลี่",
+          "en": "This is Mr. Li."
+        },
+        {
+          "h": "王先生今年四十岁。",
+          "p": "wáng xiān sheng jīn nián sì shí suì",
+          "th": "ปีนี้คุณหวังอายุ 40 ปี",
+          "en": "Mr. Wang is forty this year."
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": 17,
+      "han": "小姐",
+      "py": "xiǎo jiě",
+      "th": "คุณผู้หญิง / นางสาว",
+      "en": "Miss; Ms.",
+      "img": "15_小姐.webp",
+      "tip": {
+        "h": "李小姐，是礼貌的称呼。",
+        "p": "lǐ xiǎo jiě shì lǐ mào de chēng hu",
+        "th": "李小姐 เป็นคำเรียกอย่างสุภาพในบางบริบท",
+        "en": "李小姐 is a polite form of address in some contexts."
+      },
+      "coll": [
+        {
+          "h": "李小姐",
+          "p": "lǐ xiǎo jiě",
+          "th": "คุณหลี่",
+          "en": "Miss Li"
+        },
+        {
+          "h": "王小姐",
+          "p": "wáng xiǎo jiě",
+          "th": "คุณหวัง",
+          "en": "Miss Wang"
+        }
+      ],
+      "examples": [
+        {
+          "h": "李小姐，您好！",
+          "p": "lǐ xiǎo jiě nín hǎo",
+          "th": "สวัสดีครับ/ค่ะ คุณหลี่",
+          "en": "Hello, Miss Li."
+        },
+        {
+          "h": "这是王小姐。",
+          "p": "zhè shì wáng xiǎo jiě",
+          "th": "นี่คือคุณหวัง",
+          "en": "This is Miss Wang."
+        },
+        {
+          "h": "李小姐是老师。",
+          "p": "lǐ xiǎo jiě shì lǎo shī",
+          "th": "คุณหลี่เป็นครู",
+          "en": "Miss Li is a teacher."
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": 18,
+      "han": "服务员",
+      "py": "fú wù yuán",
+      "th": "พนักงานบริการ",
+      "en": "service staff",
+      "img": "16_服务员.webp",
+      "tip": {
+        "h": "在饭店，可以叫服务员。",
+        "p": "zài fàn diàn kě yǐ jiào fú wù yuán",
+        "th": "ในร้านอาหารเรียกพนักงานว่า 服务员 ได้",
+        "en": "In a restaurant, you can say 服务员."
+      },
+      "coll": [
+        {
+          "h": "叫服务员",
+          "p": "jiào fú wù yuán",
+          "th": "เรียกพนักงาน",
+          "en": "call the staff"
+        },
+        {
+          "h": "服务员好",
+          "p": "fú wù yuán hǎo",
+          "th": "สวัสดีพนักงาน",
+          "en": "hello, server"
+        }
+      ],
+      "examples": [
+        {
+          "h": "服务员，你好！",
+          "p": "fú wù yuán nǐ hǎo",
+          "th": "สวัสดีครับ/ค่ะ พนักงาน",
+          "en": "Hello, server!"
+        },
+        {
+          "h": "服务员，请问有水吗？",
+          "p": "fú wù yuán qǐng wèn yǒu shuǐ ma",
+          "th": "พนักงานคะ/ครับ มีน้ำไหม",
+          "en": "Excuse me, do you have water?"
+        },
+        {
+          "h": "谢谢服务员。",
+          "p": "xiè xie fú wù yuán",
+          "th": "ขอบคุณพนักงาน",
+          "en": "Thank you, server."
+        }
+      ],
+      "part": 2
+    },
+    {
+      "id": 19,
+      "han": "师傅",
+      "py": "shī fu",
+      "th": "คุณช่าง / คุณคนขับ",
+      "en": "driver; skilled worker (polite)",
+      "img": "17_师傅.webp",
+      "tip": {
+        "h": "坐车时，可以叫司机师傅。",
+        "p": "zuò chē shí kě yǐ jiào sī jī shī fu",
+        "th": "เวลาใช้รถ สามารถเรียกคนขับว่า 师傅 ได้",
+        "en": "You can address a driver as 师傅."
+      },
+      "coll": [
+        {
+          "h": "司机师傅",
+          "p": "sī jī shī fu",
+          "th": "คุณคนขับรถ",
+          "en": "driver"
+        },
+        {
+          "h": "王师傅",
+          "p": "wáng shī fu",
+          "th": "คุณช่างหวัง",
+          "en": "Master Wang"
+        }
+      ],
+      "examples": [
+        {
+          "h": "师傅，您好！",
+          "p": "shī fu nín hǎo",
+          "th": "สวัสดีครับ/ค่ะ คุณคนขับ",
+          "en": "Hello, driver!"
+        },
+        {
+          "h": "师傅，谢谢！",
+          "p": "shī fu xiè xie",
+          "th": "ขอบคุณครับ/ค่ะ คุณคนขับ",
+          "en": "Thank you, driver!"
+        },
+        {
+          "h": "师傅，请去学校。",
+          "p": "shī fu qǐng qù xué xiào",
+          "th": "คุณคนขับครับ/ค่ะ ไปโรงเรียนหน่อย",
+          "en": "Driver, please go to the school."
+        }
+      ],
+      "part": 2
+    }
+  ],
+  "patterns": [
+    [
+      {
+        "h": "你今年几岁？",
+        "p": "nǐ jīn nián jǐ suì",
+        "th": "ปีนี้คุณอายุกี่ปี",
+        "en": "How old are you this year?"
+      },
+      {
+        "h": "我今年十三岁。",
+        "p": "wǒ jīn nián shí sān suì",
+        "th": "ปีนี้ฉันอายุ 13 ปี",
+        "en": "I am thirteen this year."
+      },
+      {
+        "h": "你猜我多大？",
+        "p": "nǐ cāi wǒ duō dà",
+        "th": "ลองเดาว่าฉันอายุเท่าไร",
+        "en": "Guess my age."
+      },
+      {
+        "h": "我二十岁左右。",
+        "p": "wǒ èr shí suì zuǒ yòu",
+        "th": "ฉันอายุประมาณ 20 ปี",
+        "en": "I am about twenty."
+      },
+      {
+        "h": "你属什么？",
+        "p": "nǐ shǔ shén me",
+        "th": "คุณเกิดปีนักษัตรอะไร",
+        "en": "What is your zodiac sign?"
+      },
+      {
+        "h": "我属龙。",
+        "p": "wǒ shǔ lóng",
+        "th": "ฉันเกิดปีมะโรง",
+        "en": "I am a Dragon."
+      }
+    ],
+    [
+      {
+        "h": "这是我的爷爷。",
+        "p": "zhè shì wǒ de yé ye",
+        "th": "นี่คือคุณปู่ของฉัน",
+        "en": "This is my grandpa."
+      },
+      {
+        "h": "这是我的妈妈。",
+        "p": "zhè shì wǒ de mā ma",
+        "th": "นี่คือแม่ของฉัน",
+        "en": "This is my mom."
+      },
+      {
+        "h": "叔叔，您好！",
+        "p": "shū shu nín hǎo",
+        "th": "สวัสดีครับ/ค่ะ คุณอา",
+        "en": "Hello, uncle!"
+      },
+      {
+        "h": "王先生，您好！",
+        "p": "wáng xiān sheng nín hǎo",
+        "th": "สวัสดีครับ/ค่ะ คุณหวัง",
+        "en": "Hello, Mr. Wang."
+      },
+      {
+        "h": "认识您很高兴！",
+        "p": "rèn shi nín hěn gāo xìng",
+        "th": "ยินดีที่ได้รู้จักท่าน",
+        "en": "Nice to meet you."
+      },
+      {
+        "h": "您多大年纪？",
+        "p": "nín duō dà nián jì",
+        "th": "ท่านอายุเท่าไร",
+        "en": "May I ask your age?"
+      }
+    ]
+  ],
+  "dialogs": [
+    {
+      "title": "会话一：猜年龄",
+      "py": "huì huà yī cāi nián líng",
+      "th": "บทสนทนา 1 เดาอายุ",
+      "lines": [
+        {
+          "role": "B",
+          "h": "你今年几岁？",
+          "p": "nǐ jīn nián jǐ suì",
+          "th": "ปีนี้คุณอายุกี่ปี",
+          "en": "How old are you?"
+        },
+        {
+          "role": "A",
+          "h": "我20岁左右。",
+          "p": "wǒ èr shí suì zuǒ yòu",
+          "th": "ฉันอายุประมาณ 20 ปี",
+          "en": "I am about twenty."
+        },
+        {
+          "role": "B",
+          "h": "你21岁吗？",
+          "p": "nǐ èr shí yī suì ma",
+          "th": "คุณอายุ 21 ปีใช่ไหม",
+          "en": "Are you twenty-one?"
+        },
+        {
+          "role": "A",
+          "h": "我不是21岁。",
+          "p": "wǒ bú shì èr shí yī suì",
+          "th": "ฉันไม่ได้อายุ 21 ปี",
+          "en": "I am not twenty-one."
+        },
+        {
+          "role": "B",
+          "h": "你22岁吗？",
+          "p": "nǐ èr shí èr suì ma",
+          "th": "คุณอายุ 22 ปีใช่ไหม",
+          "en": "Are you twenty-two?"
+        },
+        {
+          "role": "A",
+          "h": "对，我今年22岁。",
+          "p": "duì wǒ jīn nián èr shí èr suì",
+          "th": "ใช่ ปีนี้ฉันอายุ 22 ปี",
+          "en": "Yes, I am twenty-two."
+        }
+      ]
+    },
+    {
+      "title": "会话二：认识家人",
+      "py": "huì huà èr rèn shi jiā rén",
+      "th": "บทสนทนา 2 รู้จักครอบครัว",
+      "lines": [
+        {
+          "role": "小丽",
+          "h": "妈，这是大龙。",
+          "p": "mā zhè shì dà lóng",
+          "th": "แม่คะ นี่คือต้าหลง",
+          "en": "Mom, this is Dalong."
+        },
+        {
+          "role": "张妈",
+          "h": "你好，大龙，认识你很高兴！",
+          "p": "nǐ hǎo dà lóng rèn shi nǐ hěn gāo xìng",
+          "th": "สวัสดีต้าหลง ยินดีที่ได้รู้จัก",
+          "en": "Hello, Dalong. Nice to meet you."
+        },
+        {
+          "role": "大龙",
+          "h": "我也很高兴。阿姨，您很年轻！",
+          "p": "wǒ yě hěn gāo xìng ā yí nín hěn nián qīng",
+          "th": "ผมก็ดีใจที่ได้รู้จัก คุณน้าดูสาวมาก",
+          "en": "Nice to meet you too. Auntie, you look young!"
+        },
+        {
+          "role": "张妈",
+          "h": "哪里哪里！大龙，你多大？",
+          "p": "nǎ li nǎ li dà lóng nǐ duō dà",
+          "th": "ไม่หรอกจ้ะ ต้าหลง เธออายุเท่าไร",
+          "en": "Oh, not at all! Dalong, how old are you?"
+        },
+        {
+          "role": "大龙",
+          "h": "我22岁。",
+          "p": "wǒ èr shí èr suì",
+          "th": "ผมอายุ 22 ปี",
+          "en": "I am twenty-two."
+        },
+        {
+          "role": "张妈",
+          "h": "哦，你1988年出生，属龙。",
+          "p": "ò nǐ yī jiǔ bā bā nián chū shēng shǔ lóng",
+          "th": "อ๋อ เธอเกิดปี 1988 ปีมะโรง",
+          "en": "Oh, you were born in 1988, the Year of the Dragon."
+        },
+        {
+          "role": "大龙",
+          "h": "属龙？是，我叫白大龙！",
+          "p": "shǔ lóng shì wǒ jiào bái dà lóng",
+          "th": "ปีมะโรงเหรอ ใช่ ผมชื่อไป๋ต้าหลง",
+          "en": "The Dragon? Yes, my name is Bai Dalong!"
+        }
+      ]
+    },
+    {
+      "title": "会话三：第一次见面",
+      "py": "huì huà sān dì yī cì jiàn miàn",
+      "th": "บทสนทนา 3 พบกันครั้งแรก",
+      "lines": [
+        {
+          "role": "A",
+          "h": "您好，您是王先生吗？",
+          "p": "nín hǎo nín shì wáng xiān sheng ma",
+          "th": "สวัสดีครับ/ค่ะ คุณคือคุณหวังใช่ไหม",
+          "en": "Hello, are you Mr. Wang?"
+        },
+        {
+          "role": "B",
+          "h": "是的，我是。",
+          "p": "shì de wǒ shì",
+          "th": "ใช่ครับ ผมเอง",
+          "en": "Yes, I am."
+        },
+        {
+          "role": "A",
+          "h": "很高兴认识您。",
+          "p": "hěn gāo xìng rèn shi nín",
+          "th": "ยินดีที่ได้รู้จักท่าน",
+          "en": "Nice to meet you."
+        },
+        {
+          "role": "B",
+          "h": "我也很高兴！",
+          "p": "wǒ yě hěn gāo xìng",
+          "th": "ผมก็ดีใจที่ได้รู้จัก",
+          "en": "Nice to meet you too!"
+        },
+        {
+          "role": "A",
+          "h": "您是哪国人？",
+          "p": "nín shì nǎ guó rén",
+          "th": "คุณเป็นคนประเทศอะไร",
+          "en": "What country are you from?"
+        },
+        {
+          "role": "B",
+          "h": "我是泰国人。",
+          "p": "wǒ shì tài guó rén",
+          "th": "ผมเป็นคนไทย",
+          "en": "I am Thai."
+        },
+        {
+          "role": "A",
+          "h": "您多大年纪？",
+          "p": "nín duō dà nián jì",
+          "th": "คุณอายุเท่าไร",
+          "en": "How old are you?"
+        },
+        {
+          "role": "B",
+          "h": "我三十六岁。",
+          "p": "wǒ sān shí liù suì",
+          "th": "ผมอายุ 36 ปี",
+          "en": "I am thirty-six."
+        },
+        {
+          "role": "A",
+          "h": "您属什么？",
+          "p": "nín shǔ shén me",
+          "th": "คุณเกิดปีนักษัตรอะไร",
+          "en": "What sign are you?"
+        },
+        {
+          "role": "B",
+          "h": "我属马。",
+          "p": "wǒ shǔ mǎ",
+          "th": "ผมเกิดปีมะเมีย",
+          "en": "I am a Horse."
+        }
+      ]
+    }
+  ],
+  "family": {
+    "爷爷": {
+      "h": "爷爷",
+      "p": "yé ye",
+      "th": "คุณปู่",
+      "en": "grandpa (Dad’s father)"
+    },
+    "奶奶": {
+      "h": "奶奶",
+      "p": "nǎi nai",
+      "th": "คุณย่า",
+      "en": "grandma (Dad’s mother)"
+    },
+    "叔叔": {
+      "h": "叔叔",
+      "p": "shū shu",
+      "th": "คุณอา",
+      "en": "uncle"
+    },
+    "爸爸": {
+      "h": "爸爸",
+      "p": "bà ba",
+      "th": "พ่อ",
+      "en": "dad"
+    },
+    "妈妈": {
+      "h": "妈妈",
+      "p": "mā ma",
+      "th": "แม่",
+      "en": "mom"
+    },
+    "阿姨": {
+      "h": "阿姨",
+      "p": "ā yí",
+      "th": "คุณน้า / คุณป้า",
+      "en": "auntie"
+    },
+    "外公": {
+      "h": "外公",
+      "p": "wài gōng",
+      "th": "คุณตา",
+      "en": "grandpa (Mom’s father)"
+    },
+    "外婆": {
+      "h": "外婆",
+      "p": "wài pó",
+      "th": "คุณยาย",
+      "en": "grandma (Mom’s mother)"
+    },
+    "哥哥": {
+      "h": "哥哥",
+      "p": "gē ge",
+      "th": "พี่ชาย",
+      "en": "older brother"
+    },
+    "姐姐": {
+      "h": "姐姐",
+      "p": "jiě jie",
+      "th": "พี่สาว",
+      "en": "older sister"
+    },
+    "我": {
+      "h": "我",
+      "p": "wǒ",
+      "th": "ฉัน",
+      "en": "me"
+    },
+    "妹妹": {
+      "h": "妹妹",
+      "p": "mèi mei",
+      "th": "น้องสาว",
+      "en": "younger sister"
+    },
+    "弟弟": {
+      "h": "弟弟",
+      "p": "dì di",
+      "th": "น้องชาย",
+      "en": "younger brother"
+    }
+  },
+  "familySentences": [
+    {
+      "h": "爷爷是爸爸的爸爸。",
+      "p": "yé ye shì bà ba de bà ba",
+      "th": "คุณปู่คือพ่อของพ่อ",
+      "en": "Grandpa is Dad’s father."
+    },
+    {
+      "h": "奶奶是爸爸的妈妈。",
+      "p": "nǎi nai shì bà ba de mā ma",
+      "th": "คุณย่าคือแม่ของพ่อ",
+      "en": "Grandma is Dad’s mother."
+    },
+    {
+      "h": "外公是妈妈的爸爸。",
+      "p": "wài gōng shì mā ma de bà ba",
+      "th": "คุณตาคือพ่อของแม่",
+      "en": "Grandpa is Mom’s father."
+    },
+    {
+      "h": "外婆是妈妈的妈妈。",
+      "p": "wài pó shì mā ma de mā ma",
+      "th": "คุณยายคือแม่ของแม่",
+      "en": "Grandma is Mom’s mother."
+    }
+  ],
+  "zodiacIntro": [
+    {
+      "h": "中国有十二生肖。",
+      "p": "zhōng guó yǒu shí èr shēng xiào",
+      "th": "จีนมี 12 ปีนักษัตร",
+      "en": "China has twelve zodiac animals."
+    },
+    {
+      "h": "每年有一个动物。",
+      "p": "měi nián yǒu yí gè dòng wù",
+      "th": "แต่ละปีมีสัตว์หนึ่งตัว",
+      "en": "Each year has one animal."
+    },
+    {
+      "h": "你属什么？",
+      "p": "nǐ shǔ shén me",
+      "th": "คุณเกิดปีนักษัตรอะไร",
+      "en": "What is your zodiac sign?"
+    }
+  ],
+  "zodiac": [
+    {
+      "i": 0,
+      "han": "鼠",
+      "py": "shǔ",
+      "th": "ปีชวด",
+      "en": "Rat",
+      "img": "01_鼠.jpg",
+      "example": {
+        "h": "我属鼠。",
+        "p": "wǒ shǔ shǔ",
+        "th": "ฉันเกิดปีชวด",
+        "en": "I am a Rat."
+      }
+    },
+    {
+      "i": 1,
+      "han": "牛",
+      "py": "niú",
+      "th": "ปีฉลู",
+      "en": "Ox",
+      "img": "02_牛.jpg",
+      "example": {
+        "h": "我属牛。",
+        "p": "wǒ shǔ niú",
+        "th": "ฉันเกิดปีฉลู",
+        "en": "I am a Ox."
+      }
+    },
+    {
+      "i": 2,
+      "han": "虎",
+      "py": "hǔ",
+      "th": "ปีขาล",
+      "en": "Tiger",
+      "img": "03_虎.jpg",
+      "example": {
+        "h": "我属虎。",
+        "p": "wǒ shǔ hǔ",
+        "th": "ฉันเกิดปีขาล",
+        "en": "I am a Tiger."
+      }
+    },
+    {
+      "i": 3,
+      "han": "兔",
+      "py": "tù",
+      "th": "ปีเถาะ",
+      "en": "Rabbit",
+      "img": "04_兔.jpg",
+      "example": {
+        "h": "我属兔。",
+        "p": "wǒ shǔ tù",
+        "th": "ฉันเกิดปีเถาะ",
+        "en": "I am a Rabbit."
+      }
+    },
+    {
+      "i": 4,
+      "han": "龙",
+      "py": "lóng",
+      "th": "ปีมะโรง",
+      "en": "Dragon",
+      "img": "05_龙.jpg",
+      "example": {
+        "h": "我属龙。",
+        "p": "wǒ shǔ lóng",
+        "th": "ฉันเกิดปีมะโรง",
+        "en": "I am a Dragon."
+      }
+    },
+    {
+      "i": 5,
+      "han": "蛇",
+      "py": "shé",
+      "th": "ปีมะเส็ง",
+      "en": "Snake",
+      "img": "06_蛇.jpg",
+      "example": {
+        "h": "我属蛇。",
+        "p": "wǒ shǔ shé",
+        "th": "ฉันเกิดปีมะเส็ง",
+        "en": "I am a Snake."
+      }
+    },
+    {
+      "i": 6,
+      "han": "马",
+      "py": "mǎ",
+      "th": "ปีมะเมีย",
+      "en": "Horse",
+      "img": "07_马.jpg",
+      "example": {
+        "h": "我属马。",
+        "p": "wǒ shǔ mǎ",
+        "th": "ฉันเกิดปีมะเมีย",
+        "en": "I am a Horse."
+      }
+    },
+    {
+      "i": 7,
+      "han": "羊",
+      "py": "yáng",
+      "th": "ปีมะแม",
+      "en": "Goat",
+      "img": "08_羊.jpg",
+      "example": {
+        "h": "我属羊。",
+        "p": "wǒ shǔ yáng",
+        "th": "ฉันเกิดปีมะแม",
+        "en": "I am a Goat."
+      }
+    },
+    {
+      "i": 8,
+      "han": "猴",
+      "py": "hóu",
+      "th": "ปีวอก",
+      "en": "Monkey",
+      "img": "09_猴.jpg",
+      "example": {
+        "h": "我属猴。",
+        "p": "wǒ shǔ hóu",
+        "th": "ฉันเกิดปีวอก",
+        "en": "I am a Monkey."
+      }
+    },
+    {
+      "i": 9,
+      "han": "鸡",
+      "py": "jī",
+      "th": "ปีระกา",
+      "en": "Rooster",
+      "img": "10_鸡.jpg",
+      "example": {
+        "h": "我属鸡。",
+        "p": "wǒ shǔ jī",
+        "th": "ฉันเกิดปีระกา",
+        "en": "I am a Rooster."
+      }
+    },
+    {
+      "i": 10,
+      "han": "狗",
+      "py": "gǒu",
+      "th": "ปีจอ",
+      "en": "Dog",
+      "img": "11_狗.jpg",
+      "example": {
+        "h": "我属狗。",
+        "p": "wǒ shǔ gǒu",
+        "th": "ฉันเกิดปีจอ",
+        "en": "I am a Dog."
+      }
+    },
+    {
+      "i": 11,
+      "han": "猪",
+      "py": "zhū",
+      "th": "ปีกุน",
+      "en": "Pig",
+      "img": "12_猪.jpg",
+      "example": {
+        "h": "我属猪。",
+        "p": "wǒ shǔ zhū",
+        "th": "ฉันเกิดปีกุน",
+        "en": "I am a Pig."
+      }
+    }
+  ]
+}
